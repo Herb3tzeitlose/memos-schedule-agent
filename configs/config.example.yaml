@@ -1,0 +1,18 @@
+# 复制本文件为 config.yaml 后填入自己的配置（config.yaml 已被 .gitignore 忽略）
+# 支持 ${ENV_VAR} 环境变量写法
+
+server:
+  timezone: "Asia/Shanghai"
+  data_dir: "./data"
+
+# Memos 26.11.3+ 只读配置（代码里强制只拉 PRIVATE，不包含写/删接口）
+memos:
+  base_url: "https://your-memos.example.com"
+  access_token: "${MEMOS_ACCESS_TOKEN}"
+
+# Outlook 个人账号纯日历配置（只申请日历读写，不碰邮箱）
+outlook:
+  enabled: true
+  client_id: "${OUTLOOK_CLIENT_ID}"
+  tenant: "consumers"
+  secondary_calendar_name: "AI 建议日程"

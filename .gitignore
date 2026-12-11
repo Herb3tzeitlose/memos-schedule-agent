@@ -1,0 +1,25 @@
+# Local secrets & runtime state (NEVER commit)
+config.yaml
+*.local.yaml
+.env
+.env.*
+data/
+logs/
+*.db
+*.db-shm
+*.db-wal
+*.token
+*.token.json
+
+# Build outputs
+bin/
+dist/
+*.exe
+memos-schedule-agent
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
