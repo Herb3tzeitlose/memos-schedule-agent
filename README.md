@@ -79,7 +79,7 @@ chmod 600 config.yaml
 
 > 程序默认会按 `SCHEDULE_AGENT_CONFIG` 环境变量 → 当前目录 `config.yaml` → 可执行文件同级目录 `config.yaml` 的顺序自动寻找配置，相对路径的 `data_dir` 也会自动基于 `config.yaml` 所在目录解析。
 
-### 2. 注册 Outlook 个人号免费应用（避坑笔记）
+### 2. 注册 Outlook 个人号免费应用
 
 注册微软应用本身免费，不需要付费订阅，但 `portal.azure.com` 很容易把新账号引导去绑信用卡。实测按下面步骤走最省事：
 
